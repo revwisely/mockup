@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="/pdf-src/playbook.css">
+</head>
+<body>
+
+<!-- ============ 1. COVER ============ -->
+<div class="page">
+  <div style="margin-top: 1.2in;">
+    <p class="eyebrow">Magnetiz Playbook 18</p>
+    <h1>The<br>Claude Code<br>for Marketing<br>Playbook</h1>
+    <p class="lead" style="margin-top: 20px; max-width: 5.4in;">Does every AI draft your team gets start from zero? Give Claude Code one marketing brain to read before it writes, and checks every draft has to pass before a person sees it.</p>
+    <div style="margin-top: 26px;">
+      <span class="chip c-amber">Marketing</span><span class="chip">December 2026</span>
+    </div>
+  </div>
+  <div style="position: absolute; bottom: 1.4in; left: 0.75in; right: 0.75in;">
+    <blockquote>The draft was fast. Then someone spent an hour rewriting it into what the company actually says, and the number in it was made up.<br><span style="font-style: normal; font-size: 10px; color: #484F58;">The failure this playbook fixes</span></blockquote>
+  </div>
+  <div class="footer"><span class="logo">magnetiz<span class="a">.ai</span></span><span>IMPLEMENTATION KIT</span></div>
+</div>
+
+<!-- ============ 2. THE SYSTEM, END TO END ============ -->
+<div class="page">
+  <p class="eyebrow">The system, end to end</p>
+  <div class="diagram-wrap">
+    <img src="/assets/diagrams/claude-code-marketing.svg" alt="Workflow diagram">
+  </div>
+  <div class="footer"><span class="logo">magnetiz<span class="a">.ai</span></span><span>02</span></div>
+</div>
+
+<!-- ============ 3. THE METHOD (steps 01 to 04) ============ -->
+<div class="page">
+  <p class="eyebrow">The method</p>
+  <h2>How It Works</h2>
+  <p style="margin-bottom: 8px;">Six steps. The first four are set up once per job, the fifth runs on every draft and the sixth every week. The worksheets for every one of them ship as the markdown files in this kit.</p>
+  <hr class="rule">
+
+  <div class="step">
+    <h3><span class="stepnum">01</span>Pick the jobs worth handing over</h3>
+    <p>Claude Code does marketing work well when the work is a job with an input, an owner and a finished shape. A job passes when it happens at least every two weeks, starts from an input you can point at, has a named owner, has a done shape you can write down, and a wrong output is caught before anyone outside sees it. Write two numbers per job before the first run, the result it is for and how many drafts get used.</p>
+    <p class="watch">Watch for positioning on the list. Claude Code reads your positioning. A person decides it.</p>
+  </div>
+
+  <div class="step">
+    <h3><span class="stepnum">02</span>Write the marketing brain</h3>
+    <p>A folder of plain text files that says what your team knows. Company and offer, buyers, positioning, buyer language quoted word for word, a proof library where every claim has a tag, a source and a date, and numbered rules. Each file has an owner, a version and a last-checked date, and every claim is graded. A file not written yet says so.</p>
+  </div>
+
+  <table style="margin-top: 6px;">
+    <tr><th>Grade</th><th>Means</th><th>In public copy</th></tr>
+    <tr><td>A</td><td>Your own data, with where it lives</td><td>Yes</td></tr>
+    <tr><td>B</td><td>Outside research, read on the source page, with link and date</td><td>Yes, with the source</td></tr>
+    <tr><td>C</td><td>The team's judgment</td><td>Only written as a view</td></tr>
+  </table>
+
+  <div class="step" style="margin-top: 12px;">
+    <h3><span class="stepnum">03</span>Write the CLAUDE.md that points at it</h3>
+    <p>The file Claude Code reads at the start of every session in a folder. What the folder is for, where the brain lives, and five hard rules. Drafts only, never publish. Every number carries a proof tag. Quotes come from the buyer language file. No customer named without approval. A gap in the brain means stop, not guess. Anthropic's guidance is under 200 lines.</p>
+  </div>
+
+  <div class="step">
+    <h3><span class="stepnum">04</span>Turn each job into a skill</h3>
+    <p>A folder with a SKILL.md file, one job each. Its owner, its input, the brain files to read, the steps, the output file and its sections, and the checks. Test it on three past inputs, and hand it over when two of three outputs would have been used after light edits.</p>
+  </div>
+
+  <div class="footer"><span class="logo">magnetiz<span class="a">.ai</span></span><span>03</span></div>
+</div>
+
+<!-- ============ 4. THE METHOD (05 to 06) ============ -->
+<div class="page">
+  <div class="step">
+    <h3><span class="stepnum">05</span>Connect tools read-first, and check every draft</h3>
+    <p>Skills read Drive, HubSpot, Slack and the ad platforms and write nothing to them. A hook runs a short script every time Claude Code writes a draft, so the checks run whether or not the model chooses to. A failure goes back with the line and the rule, and the skill rewrites. A person reads what passes.</p>
+  </div>
+
+  <table>
+    <tr><th>Check</th><th>Sends the draft back when</th></tr>
+    <tr><td>C1 Proof tag</td><td>A number has no tag, or the tag is not in the proof library</td></tr>
+    <tr><td>C2 Customer names</td><td>A customer is named who has not approved it</td></tr>
+    <tr><td>C3 Prices</td><td>A currency figure appears in copy about your offer</td></tr>
+    <tr><td>C4 Banned words</td><td>A word on your banned list appears</td></tr>
+    <tr><td>C5 Quotes</td><td>A quote is not in the buyer language file word for word</td></tr>
+    <tr><td>C6 One ask</td><td>A short piece has more than one call to action</td></tr>
+  </table>
+
+  <div class="step" style="margin-top: 14px;">
+    <h3><span class="stepnum">06</span>Keep the brain true, weekly</h3>
+    <p>Count what each skill made and what happened to it. When a reviewer fixes the same thing twice, write a proposal with the file, the line now, the new line and the edit behind it, and change nothing until the owner approves. Re-check files older than 90 days. Read less only per skill, after weeks with nothing wrong.</p>
+  </div>
+
+  <hr class="rule">
+  <div class="box">
+    <h3>Three rules that keep it honest</h3>
+    <ul>
+      <li><strong>Claude Code proposes, the owner decides.</strong> Nothing in the brain changes without the file's owner.</li>
+      <li><strong>Test the checks before they guard anything.</strong> Plant one break per check and confirm all six come back.</li>
+      <li><strong>Anything that publishes stays with a person.</strong> At every level of trust, the publish button is theirs.</li>
+    </ul>
+  </div>
+  <div class="footer"><span class="logo">magnetiz<span class="a">.ai</span></span><span>04</span></div>
+</div>
+
+<!-- ============ 5. IN THIS KIT + CTA ============ -->
+<div class="page">
+  <p class="eyebrow">In this kit</p>
+  <h2>The Worksheets</h2>
+  <p>Markdown files, ready to fill against your own team and tools. Start in this order.</p>
+
+  <div class="box"><h3>1 &nbsp;sample-team-and-answer-key.md</h3><p>An invented marketing team running one brief through the kit. The checks send back three of seven lines and the person catches a fourth.</p></div>
+  <div class="box"><h3>2 &nbsp;jobs-list.md &nbsp;+&nbsp; brain-files.md</h3><p>The five tests for a job, the two numbers per job, and the ten brain files with owners and grades.</p></div>
+  <div class="box"><h3>3 &nbsp;claude-md-template.md &nbsp;+&nbsp; skill-template.md</h3><p>The folder layout, the CLAUDE.md with its hard rules, and a skill with a three-input test.</p></div>
+  <div class="box"><h3>4 &nbsp;draft-checks.md</h3><p>Tool connections read-first, the six checks, the hook and the script that runs them.</p></div>
+  <div class="box"><h3>5 &nbsp;weekly-read.md</h3><p>What got used, edits turned into proposals, what went stale, and when a person can read less.</p></div>
+
+  <hr class="rule">
+  <h2 style="margin-top: 16px;">Want This Running in Your Stack?</h2>
+  <p style="max-width: 5.6in;">Magnetiz builds workflows like this one inside your tools, with your team trained to run them. First workflow in production within 30 days of kickoff.</p>
+  <p style="margin-top: 10px;"><a href="https://www.magnetiz.ai" style="color:#4A9ECE; font-weight:700; text-decoration:none;">magnetiz.ai</a> <span style="color:#484F58;">&nbsp;·&nbsp;</span> <a href="https://calendly.com/chrisp-oymm/25min" style="color:#4A9ECE; font-weight:700; text-decoration:none;">Schedule Call</a></p>
+  <p style="margin-top: 24px; color: #484F58; font-size: 10.5px;">One brain, one skill per job, and nothing unchecked reaches a person.</p>
+  <div class="footer"><span class="logo">magnetiz<span class="a">.ai</span></span><span>05 · MAGNETIZ.AI · PLAYBOOK 18</span></div>
+</div>
+
+</body>
+</html>

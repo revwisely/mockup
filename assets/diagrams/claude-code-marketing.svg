@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 745 880" font-family="ui-monospace, SFMono-Regular, Menlo, 'JetBrains Mono', monospace" role="img" aria-label="Claude Code for marketing: pick the jobs worth handing over, write a CLAUDE.md that points at the marketing brain, turn each job into a skill that reads tools read-only, run draft checks on every draft through a hook, send failures back to the skill, have a person read what passes, and read weekly what was used so the brain stays true.">
+  <defs>
+    <marker id="s-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0.5 L7.5,4 L0,7.5" fill="none" stroke="#4A9ECE" stroke-width="1.4"/>
+    </marker>
+    <marker id="s-arrdim" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0.5 L7.5,4 L0,7.5" fill="none" stroke="#484F58" stroke-width="1.4"/>
+    </marker>
+    <marker id="s-arramb" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0.5 L7.5,4 L0,7.5" fill="none" stroke="#E5C07B" stroke-width="1.4"/>
+    </marker>
+    <filter id="s-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="s-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="rgba(74,158,206,0.10)"/>
+    </pattern>
+  </defs>
+
+  <rect width="745" height="880" fill="#0d1117"/>
+  <rect width="745" height="880" fill="url(#s-dots)"/>
+
+  <g class="dx" stroke="#30363d" stroke-width="1.5" fill="none">
+    <!-- jobs -> CLAUDE.md and the brain -->
+    <path d="M372,98 V112" stroke="#4A9ECE"/>
+    <path d="M222,112 H522"/>
+    <path d="M222,112 V130" marker-end="url(#s-arrdim)"/>
+    <path d="M522,112 V130" marker-end="url(#s-arrdim)"/>
+    <!-- CLAUDE.md points at the brain -->
+    <path d="M327,164 H411" marker-end="url(#s-arrdim)" stroke="#56B6C2"/>
+    <!-- both feed the skills -->
+    <path d="M222,198 V220 H522 V198"/>
+    <path d="M372,220 V238" marker-end="url(#s-arr)" stroke="#4A9ECE"/>
+    <!-- tools, read only, into the skills -->
+    <path d="M140,278 H146" marker-end="url(#s-arrdim)" stroke="#56B6C2"/>
+    <!-- skills -> checks -->
+    <path d="M372,312 V350" marker-end="url(#s-arr)" stroke="#4A9ECE"/>
+    <!-- checks -> person and sent back -->
+    <path d="M372,430 V446"/>
+    <path d="M222,446 H522"/>
+    <path d="M222,446 V456" marker-end="url(#s-arrdim)" stroke="#98C379"/>
+    <path d="M522,446 V456" marker-end="url(#s-arrdim)" stroke="#E06C75"/>
+    <!-- person -> weekly read -->
+    <path d="M222,530 V556 H372 V570" marker-end="url(#s-arr)" stroke="#4A9ECE"/>
+  </g>
+
+  <!-- a failed draft goes back to the skill -->
+  <path id="n-back-loop" class="dx" d="M627,496 H700 V278 H598" fill="none" stroke="#E06C75" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#s-arrdim)"/>
+
+  <!-- the read proposes changes to the brain -->
+  <path id="n-loop" class="dx" d="M542,612 H730 V164 H633" fill="none" stroke="#484F58" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#s-arrdim)"/>
+
+  <circle class="dx" r="3.2" fill="#4A9ECE" filter="url(#s-glow)">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M372,50 V112 H522 V220 H372 V446 H222 V556 H372 V576"/>
+  </circle>
+  <circle class="dx" r="2.8" fill="#E06C75" filter="url(#s-glow)">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M627,496 H700 V278 H598"/>
+  </circle>
+
+  <!-- 1 the jobs -->
+  <g id="n-jobs" class="dx">
+    <rect x="142" y="34" width="460" height="64" rx="9" fill="#1c2333" stroke="#30363d"/>
+    <text class="dx" x="372" y="60" text-anchor="middle" fill="#E6EDF3" font-size="14" font-weight="600">THE JOBS WORTH HANDING OVER</text>
+    <text class="dx" x="372" y="78" text-anchor="middle" fill="#8B949E" font-size="10">campaign brief &#183; ad variants &#183; page review &#183; weekly report</text>
+    <text class="dx" x="372" y="91" text-anchor="middle" fill="#E5C07B" font-size="9">an input, an owner, a finished shape, a reviewer</text>
+  </g>
+
+  <!-- 3 CLAUDE.md -->
+  <g id="n-claudemd" class="dx">
+    <rect x="117" y="130" width="210" height="68" rx="9" fill="#1c2333" stroke="#56B6C2"/>
+    <text class="dx" x="222" y="156" text-anchor="middle" fill="#56B6C2" font-size="13" font-weight="700">CLAUDE.md</text>
+    <text class="dx" x="222" y="174" text-anchor="middle" fill="#8B949E" font-size="9.5">read at every session start</text>
+    <text class="dx" x="222" y="188" text-anchor="middle" fill="#E5C07B" font-size="8.5">drafts only &#183; never edit the brain</text>
+  </g>
+
+  <!-- 2 the brain -->
+  <g id="n-brain" class="dx">
+    <rect x="417" y="130" width="210" height="68" rx="9" fill="#1c2333" stroke="#C678DD"/>
+    <text class="dx" x="522" y="156" text-anchor="middle" fill="#C678DD" font-size="13" font-weight="700">MARKETING BRAIN</text>
+    <text class="dx" x="522" y="174" text-anchor="middle" fill="#8B949E" font-size="9.5">offer &#183; buyers &#183; proof &#183; rules</text>
+    <text class="dx" x="522" y="188" text-anchor="middle" fill="#8B949E" font-size="9.5">an owner and a date on each file</text>
+  </g>
+
+  <!-- 4 the skills -->
+  <g id="n-skills" class="dx">
+    <rect x="152" y="244" width="440" height="68" rx="9" fill="#1c2333" stroke="#4A9ECE"/>
+    <text class="dx" x="372" y="270" text-anchor="middle" fill="#4A9ECE" font-size="14" font-weight="700">ONE SKILL PER JOB</text>
+    <text class="dx" x="372" y="288" text-anchor="middle" fill="#8B949E" font-size="10">input &#183; brain files &#183; steps &#183; output file</text>
+    <text class="dx" x="372" y="302" text-anchor="middle" fill="#8B949E" font-size="9.5">writes to drafts, never publishes</text>
+  </g>
+
+  <!-- 5 tools -->
+  <g id="n-tools" class="dx">
+    <rect x="14" y="255" width="126" height="46" rx="8" fill="#1c2333" stroke="#56B6C2" stroke-dasharray="4 3"/>
+    <text class="dx" x="77" y="275" text-anchor="middle" fill="#56B6C2" font-size="11" font-weight="700">TOOLS</text>
+    <text class="dx" x="77" y="291" text-anchor="middle" fill="#8B949E" font-size="9">read only</text>
+  </g>
+
+  <!-- 5 the checks -->
+  <g id="n-checks" class="dx">
+    <g filter="url(#s-glow)">
+      <rect x="152" y="356" width="440" height="74" rx="9" fill="#0d1117" stroke="#E5C07B" stroke-width="1.6"/>
+    </g>
+    <text class="dx" x="372" y="382" text-anchor="middle" fill="#E5C07B" font-size="14" font-weight="800">&#9608;&#9608; DRAFT CHECKS &#9608;&#9608;</text>
+    <text class="dx" x="372" y="402" text-anchor="middle" fill="#8B949E" font-size="9.5">proof tag &#183; customer names &#183; prices &#183; banned words &#183; quotes</text>
+    <text class="dx" x="372" y="416" text-anchor="middle" fill="#8B949E" font-size="9.5">a hook runs them on every draft, no model in it</text>
+  </g>
+
+  <!-- person and sent back -->
+  <g id="n-person" class="dx">
+    <rect x="117" y="462" width="210" height="68" rx="9" fill="#1c2333" stroke="#98C379"/>
+    <text class="dx" x="222" y="488" text-anchor="middle" fill="#98C379" font-size="13" font-weight="700">A PERSON READS</text>
+    <text class="dx" x="222" y="506" text-anchor="middle" fill="#8B949E" font-size="9.5">right, true, worth it</text>
+    <text class="dx" x="222" y="520" text-anchor="middle" fill="#8B949E" font-size="9.5">nothing publishes without them</text>
+  </g>
+  <g id="n-back" class="dx">
+    <rect x="417" y="462" width="210" height="68" rx="9" fill="#1c2333" stroke="#E06C75"/>
+    <text class="dx" x="522" y="488" text-anchor="middle" fill="#E06C75" font-size="13" font-weight="700">SENT BACK</text>
+    <text class="dx" x="522" y="506" text-anchor="middle" fill="#8B949E" font-size="9.5">with the line and the rule</text>
+    <text class="dx" x="522" y="520" text-anchor="middle" fill="#8B949E" font-size="9.5">the skill fixes and rewrites</text>
+  </g>
+
+  <!-- 6 the weekly read -->
+  <g id="n-read" class="dx">
+    <rect x="202" y="576" width="340" height="72" rx="9" fill="#1c2333" stroke="#4A9ECE"/>
+    <text class="dx" x="372" y="602" text-anchor="middle" fill="#4A9ECE" font-size="14" font-weight="700">WEEKLY READ</text>
+    <text class="dx" x="372" y="620" text-anchor="middle" fill="#8B949E" font-size="10">used &#183; edited &#183; thrown away &#183; sent back</text>
+    <text class="dx" x="372" y="634" text-anchor="middle" fill="#8B949E" font-size="10">edits become proposals the owner approves</text>
+  </g>
+
+  <text class="dx" x="372" y="720" text-anchor="middle" fill="#8B949E" font-size="11" font-style="italic">"The model proposes. The brain's owner decides."</text>
+  <text class="dx" x="372" y="866" text-anchor="middle" fill="#484F58" font-size="10" letter-spacing="1">MAGNETIZ.AI &#183; CLAUDE CODE FOR MARKETING</text>
+</svg>

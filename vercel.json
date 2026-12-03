@@ -56,6 +56,8 @@
     { "source": "/k/lead-routing", "destination": "/assets/kits/lead-routing-kit.zip" },
     { "source": "/playbook/account-research", "destination": "/playbook-account-research.html" },
     { "source": "/k/account-research", "destination": "/assets/kits/account-research-kit.zip" },
+    { "source": "/playbook/claude-code-marketing", "destination": "/playbook-claude-code-marketing.html" },
+    { "source": "/k/claude-code-marketing", "destination": "/assets/kits/claude-code-marketing-kit.zip" },
     { "source": "/case-studies", "destination": "/case-studies.html" },
     { "source": "/case-study", "destination": "/case-studies.html" },
     { "source": "/case-study/signal-detection", "destination": "/case-study-signal-detection.html" },
